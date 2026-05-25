@@ -1,0 +1,68 @@
+/* Background */
+.stApp {
+    background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* Title */
+.main-title {
+    text-align: center;
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+
+/* Text Area */
+textarea {
+    background-color: #1e293b !important;
+    color: white !important;
+    border-radius: 12px !important;
+}
+
+
+/* Button */
+.stButton > button {
+    width: 100%;
+    background: linear-gradient(90deg, #2563eb, #3b82f6);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    border: none;
+    padding: 12px;
+}
+
+
+/* Spam Box */
+.spam-box {
+    background: linear-gradient(135deg, #dc2626, #ef4444);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* Ham Box */
+.ham-box {
+    background: linear-gradient(135deg, #16a34a, #22c55e);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+}
